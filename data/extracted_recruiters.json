@@ -1,0 +1,17 @@
+[
+  {
+    "email": "sample.recruiter@usstaffing-example.com",
+    "recruiterName": "Alex Morgan",
+    "recruiterHeadline": "Senior US IT Recruiter | C2C & W2 Hiring",
+    "profileUrl": "https://www.linkedin.com/in/sample-recruiter",
+    "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:0000000000/",
+    "matchedKeywords": [
+      "Java Developer",
+      "C2C",
+      "W2"
+    ],
+    "snippet": "Urgent Requirement: Java Developer (C2C / W2) - Austin, TX (US). Share resumes to sample.recruiter@usstaffing-example.com...",
+    "source": "Sample Seed Data",
+    "extractedAt": "2026-11-02T12:00:00.000Z"
+  }
+]

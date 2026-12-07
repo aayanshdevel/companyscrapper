@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body { font-family: Arial, sans-serif; color: #222; line-height: 1.6; }
+    .container { max-width: 620px; margin: 0 auto; padding: 16px; border: 1px solid #e0e0e0; border-radius: 6px; }
+    .highlight { background-color: #f4f7fb; padding: 12px; border-left: 4px solid #0a66c2; margin: 14px 0; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+    th { background-color: #0a66c2; color: #ffffff; }
+    .footer { margin-top: 20px; font-size: 13px; color: #555; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <p>Hi <strong>{{RECRUITER_NAME}}</strong>,</p>
+
+    <p>
+      I came across your recent LinkedIn post regarding <strong>{{MATCHED_KEYWORDS}}</strong> requirements in the US.
+      Please find our available Java Developer candidate details and current C2C hotlist summary below for your review.
+    </p>
+
+    <div class="highlight">
+      <strong>Quick Candidate / Hotlist Snapshot (C2C / W2 Ready):</strong>
+      <table>
+        <thead>
+          <tr>
+            <th>Candidate / Role</th>
+            <th>Primary Skills</th>
+            <th>Exp</th>
+            <th>Location / Relocation</th>
+            <th>Visa / Terms</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Sr. Java Full Stack Developer</td>
+            <td>Java 17, Spring Boot, Microservices, AWS, React, Kafka</td>
+            <td>8+ Yrs</td>
+            <td>TX (Open to Relocate)</td>
+            <td>H1B / C2C</td>
+          </tr>
+          <tr>
+            <td>Java Backend Engineer</td>
+            <td>Java 11/17, Spring Cloud, Hibernate, REST APIs, Docker, SQL</td>
+            <td>6+ Yrs</td>
+            <td>NJ (Remote / Hybrid)</td>
+            <td>USC / GC / C2C / W2</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>
+      Please share the complete job description or let me know a convenient time to discuss how we can support your current client requirements.
+    </p>
+
+    <div class="footer">
+      <p>
+        Best Regards,<br />
+        <strong>{{SENDER_NAME}}</strong><br />
+        US IT Staffing &amp; Bench Sales (API C2C Team)
+      </p>
+    </div>
+  </div>
+</body>
+</html>
